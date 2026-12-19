@@ -1,6 +1,42 @@
 {
   "requests": [
     {
+      "id": "163370",
+      "category": "Infant and Children Items",
+      "name": "Dumex Dulac 1",
+      "description": "Family of 5 has financial difficulties supporting their youngest with developmental issues. She requires specific milk formula from the hospital. Mom is also not working due to mental health issues, while dad has to do full-time caregiving due to child's needs.",
+      "specifications": "3 packets",
+      "contact": {
+        "org": "THK Family Service Centre @ Bukit Panjang",
+        "name": "Muhammad Idris Bin Mohd Margono",
+        "email": "idris.margono@thkmc.org.sg",
+        "phone": [
+          "87145182",
+          "67671740"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "20 Dec 2026"
+    },
+    {
+      "id": "163369",
+      "category": "Infant and Children Items",
+      "name": "Drypers Diapers",
+      "description": "Family of 5 has financial difficulties supporting their youngest with developmental issues. She requires specific milk formula from the hospital. Mom is also not working due to mental health issues, while dad has to do full-time caregiving due to child's needs.",
+      "specifications": "M size, 3 packs",
+      "contact": {
+        "org": "THK Family Service Centre @ Bukit Panjang",
+        "name": "Muhammad Idris Bin Mohd Margono",
+        "email": "idris.margono@thkmc.org.sg",
+        "phone": [
+          "87145182",
+          "67671740"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "20 Dec 2026"
+    },
+    {
       "id": "163366",
       "category": "Infant and Children Items",
       "name": "Playmat / Soft Furniture for Single mother to 2 boys with autism",
@@ -4990,17 +5026,6 @@
       "category": "Home Furnishing"
     },
     {
-      "id": "163273",
-      "name": "Dining table",
-      "description": "- Model: Loft Home Long Island Dining Table\n- Dimensions: 1400mm (L) x 800mm (W) x 750mm (H)\n- Material: Premium Armani grey sintered stone top (matte finish) with grey powder-coated aluminum legs\n- Features: Heat and scratch-resistant, solid build quality\n- Style: Minimalist design suitable for modern interiors\n- Note: Table only (chairs not included)\n- Delivery or Self Collect: Self arrange for own delivery if not using Carousell delivery, or self collect directly",
-      "location": null,
-      "validTill": "20 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
       "id": "163270",
       "name": "Wooden wine rack",
       "description": "Wooden wine rack with 4 shelves for 16 bottles and a single drawer",
@@ -5613,17 +5638,6 @@
       "validTill": "31 Dec 2026",
       "ageInYears": 2,
       "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Mobility Aids"
-    },
-    {
-      "id": "162484",
-      "name": "Medical bed with mattress",
-      "description": "Medical bed and mattress with pneumatic pressure to ease the bedsores issue.",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "20 Dec 2026",
-      "ageInYears": 3,
-      "dimensions": "3 x 6 feet",
       "deliveryCostsCoveredByDonor": true,
       "category": "Mobility Aids"
     },
