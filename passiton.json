@@ -1,6 +1,60 @@
 {
   "requests": [
     {
+      "id": "163540",
+      "category": "Infant and Children Items",
+      "name": "Baby cot/co-sharing bed",
+      "description": "Family of 4 children, strained finances as father works as a Grab Driver, mother works as an Admin staff. Unable to afford baby crib that the 4-mth-old child has now outgrown. Requires a new/preloved bassinet/co-sleeping playpen to put beside their adult bed.",
+      "specifications": "80.5cm (H) x 72cm (W) x 102cm (L)",
+      "contact": {
+        "org": "KK Women's &amp; Children's Hospital - Medical Social",
+        "name": "Cheryl Chew",
+        "email": "cheryl.chew@kkh.com.sg",
+        "phone": [
+          "63942407",
+          "62255554"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
+      "id": "163539",
+      "category": "Infant and Children Items",
+      "name": "Bath tub with stand",
+      "description": "Family of 4 children, strained finances as father works as a Grab Driver, mother works as an Admin staff. Unable to afford baby bathtub with stand. Currently mother experiences sharp pain when bending down to bath the 4-month-old.",
+      "specifications": null,
+      "contact": {
+        "org": "KK Women's &amp; Children's Hospital - Medical Social",
+        "name": "Cheryl Chew",
+        "email": "cheryl.chew@kkh.com.sg",
+        "phone": [
+          "63942407",
+          "62255554"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
+      "id": "163538",
+      "category": "Infant and Children Items",
+      "name": "High chair",
+      "description": "Family of 4 children, strained finances as father works as a Grab Driver, mother works as an Admin staff. Unable to afford high chair.",
+      "specifications": null,
+      "contact": {
+        "org": "KK Women's &amp; Children's Hospital - Medical Social",
+        "name": "Cheryl Chew",
+        "email": "cheryl.chew@kkh.com.sg",
+        "phone": [
+          "63942407",
+          "62255554"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
       "id": "163496",
       "category": "Infant and Children Items",
       "name": "Foldable Bathtub with Thermometer and Stand",
@@ -1308,6 +1362,24 @@
       },
       "deliveryCostsCoveredByDonor": true,
       "date": "27 Nov 2026"
+    },
+    {
+      "id": "162460",
+      "category": "Electrical Home Appliances",
+      "name": "Smart TV (to be delivered in late Jan/early Feb 2027)",
+      "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
+      "specifications": ">=50 inch",
+      "contact": {
+        "org": "MSF Social Service Office @ Boon Lay",
+        "name": "Lina Amirah",
+        "email": "Lina_AMIRAH@msf.gov.sg",
+        "phone": [
+          "65928744",
+          "68678580"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
     },
     {
       "id": "163498",
@@ -3006,6 +3078,77 @@
       "date": "04 Dec 2026"
     },
     {
+      "id": "163542",
+      "category": "Home Furnishing",
+      "name": "Queen sized bed",
+      "description": "Family has just moved into to stay in their new rental flat. Family consists of 2 children aged 13 and 1 years old. Mom is a single mother, currently unemployed. Family would also need delivery costs covered. Family would prefer a bed with storage compartment/drawers under due to space constraints in the home.",
+      "specifications": "1",
+      "contact": {
+        "org": "Fei Yue Community Services - HEART @ Fei Yue",
+        "name": "Ho Chao See Sophie",
+        "email": "sophieho@fycs.org",
+        "phone": [
+          "68199170"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
+      "id": "162301",
+      "category": "Home Furnishing",
+      "name": "Small wardrobe",
+      "description": "Family has 1 toddler and 1 school-going child shifting into rental flat unit. They do not have enough savings to buy basic required furnitures.",
+      "specifications": null,
+      "contact": {
+        "org": "MSF Social Service Office @ Boon Lay",
+        "name": "Lina Amirah",
+        "email": "Lina_AMIRAH@msf.gov.sg",
+        "phone": [
+          "65928744",
+          "68678580"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
+      "id": "162466",
+      "category": "Home Furnishing",
+      "name": "Sofa (to be delivered in late Jan/early Feb 2027)",
+      "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
+      "specifications": "4 seater sofa or larger",
+      "contact": {
+        "org": "MSF Social Service Office @ Boon Lay",
+        "name": "Lina Amirah",
+        "email": "Lina_AMIRAH@msf.gov.sg",
+        "phone": [
+          "65928744",
+          "68678580"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
+      "id": "162647",
+      "category": "Home Furnishing",
+      "name": "Medium wardrobe with doors",
+      "description": "Client is a single mother caring for a young daughter and elderly mother with Stage 4 renal failure. She does not have much savings left to get a wardrobe to store her mother's clothes.",
+      "specifications": null,
+      "contact": {
+        "org": "MSF Social Service Office @ Boon Lay",
+        "name": "Lina Amirah",
+        "email": "Lina_AMIRAH@msf.gov.sg",
+        "phone": [
+          "65928744",
+          "68678580"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
       "id": "163492",
       "category": "Home Furnishing",
       "name": "King size mattress",
@@ -3039,23 +3182,6 @@
       },
       "deliveryCostsCoveredByDonor": true,
       "date": "24 Dec 2026"
-    },
-    {
-      "id": "163451",
-      "category": "Home Furnishing",
-      "name": "Queen size bedframe and mattress",
-      "description": "Client (a single mother of four children) is currently unable to work due to her caregiving responsibilities for her child with special needs (who requires assistance with daily living activities). She is seeking assistance to obtain a queen-sized bed frame and mattress for herself and her two younger children, as they are currently sleeping on the floor.",
-      "specifications": "Queen size",
-      "contact": {
-        "org": "Fei Yue Family Service Centre @ Bukit Batok",
-        "name": "Chan Mian",
-        "email": "chanmian@fycs.org",
-        "phone": [
-          "65690381"
-        ]
-      },
-      "deliveryCostsCoveredByDonor": true,
-      "date": "22 Dec 2026"
     },
     {
       "id": "163386",
@@ -3411,6 +3537,24 @@
       "date": "02 Dec 2026"
     },
     {
+      "id": "163541",
+      "category": "Learning Aids",
+      "name": "Laptop",
+      "description": "Family of a single mum and her school-going child with special needs living in a 1-room rental flat needs a new laptop for the child's learning needs for school in 2027. Do Whatsapp me at 62319407 if you have a suitable laptop to donate to this family, thank you!",
+      "specifications": null,
+      "contact": {
+        "org": "MSF Social Service Office @ Woodlands, Sembawang",
+        "name": "Fatimah Azzahrah",
+        "email": "fatimah_azzahrah_noor@msf.gov.sg",
+        "phone": [
+          "62319407",
+          "67660097"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "28 Dec 2026"
+    },
+    {
       "id": "163495",
       "category": "Learning Aids",
       "name": "School textbooks (Primary 2 and Primary 4)",
@@ -3469,45 +3613,12 @@
       "category": "Attires/Clothings"
     },
     {
-      "id": "163533",
-      "name": "EuropAce_DC Motor Standing Fan",
-      "description": "- Performance: Provides excellent airflow coverage and quiet.\n- Ease of Use: Simple to assemble and operate\n- Includes: Power cord",
-      "location": "Balestier, Toa Payoh",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163532",
-      "name": "EuropAce_Stand Fan",
-      "description": "- Colour: Sleek black\n- Adjustable height and speed settings\n- Sturdy round base for maximum stability\n- Easy to assemble and operate",
-      "location": "Balestier, Toa Payoh",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163530",
-      "name": "SIMPLUS_24L Air Cooler 3-in-1 Cooling Fan",
-      "description": "- 3-in-1 Functionality: Fan, humidifier, and air cooler (Ice Box included)\n- Large Capacity: 24L water tank for long-lasting cooling\n- Energy Efficient: Uses only 0.4kWh for 8 hours of operation\n- Powerful Coverage: Cools up to 430ft² with a 9m airflow range\n- Convenient Features: Remote control, 12h timer, and 4 universal casters for easy mobility",
-      "location": "Balestier, Toa Payoh",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163529",
-      "name": "MISTRAL_Evaporative Air Cooler",
-      "description": "- Brand: Mistral Air Cooler\n- User-friendly: Digital top display for easy adjustments\n- Convenient: Water tank window to monitor levels\n- Portable: Equipped with wheels for easy movement",
-      "location": "Balestier, Toa Payoh",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
+      "id": "163535",
+      "name": "Rice cooker",
+      "description": "Rice cooker in very good condition. Easy to operate.",
+      "location": "Boat Quay, Cecil, Havelock Road, Marina, People\\",
+      "validTill": "10 Jan 2027",
+      "ageInYears": 3,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Electrical Home Appliances"
@@ -3531,17 +3642,6 @@
       "validTill": "31 Dec 2026",
       "ageInYears": 4,
       "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163494",
-      "name": "Portable Air Cooler",
-      "description": "Airleo cooling system",
-      "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-      "validTill": "23 Jan 2027",
-      "ageInYears": 4,
-      "dimensions": "374x 464 x 813.5",
       "deliveryCostsCoveredByDonor": true,
       "category": "Electrical Home Appliances"
     },
@@ -4118,17 +4218,6 @@
       "category": "Infant and Children Items"
     },
     {
-      "id": "163512",
-      "name": "Stroller",
-      "description": "The stroller i use for twice only and is still in great new condition the cupboard is also in great new condition.  I have also newborn diapers as well .",
-      "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-      "validTill": "24 Jan 2027",
-      "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
       "id": "163509",
       "name": "Life size white goose soft toy",
       "description": "Brand new goose soft toy",
@@ -4245,17 +4334,6 @@
       "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
       "validTill": "31 Dec 2026",
       "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
-      "id": "162954",
-      "name": "Beblum baby high chair (blue)",
-      "description": "Beblum high chair in blue, in good working condition with light signs of use. Foldable and height-adjustable, with removable tray and 5-point safety harness. Clean and fully functional. Tray included. Collection from Sengkang — to be arranged with the requesting organisation.",
-      "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-      "validTill": "03 Jan 2027",
-      "ageInYears": 4,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Infant and Children Items"
