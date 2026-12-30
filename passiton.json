@@ -1,6 +1,74 @@
 {
   "requests": [
     {
+      "id": "163639",
+      "category": "Infant and Children Items",
+      "name": "Drypantz (Pants) – Size XXL",
+      "description": "Client is currently unemployed as she is the primary caregiver for her 1-year-old grandson and 3-year-old granddaughter. Client is seeking donation support for diapers for her 3-year-old granddaughter, as the child did not meet the age eligibility criteria for the milk powder and diaper assistance program. Drypantz (Pants) – Size XXL",
+      "specifications": "Size XXL",
+      "contact": {
+        "org": "Fei Yue Family Service Centre @ Bukit Batok",
+        "name": "Chan Mian",
+        "email": "chanmian@fycs.org",
+        "phone": [
+          "65690381"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
+    },
+    {
+      "id": "163638",
+      "category": "Infant and Children Items",
+      "name": "Nestle Lactogen Growing Up Milk Formula - Stage 3",
+      "description": "Client is currently unemployed as she is the primary caregiver for her 1-year-old grandson and 3-year-old granddaughter. Client is seeking donation support for milk powder for her 3-year-old granddaughter, as the child did not meet the age eligibility criteria for the milk powder and diaper assistance program. Lactogen Stage 3",
+      "specifications": null,
+      "contact": {
+        "org": "Fei Yue Family Service Centre @ Bukit Batok",
+        "name": "Chan Mian",
+        "email": "chanmian@fycs.org",
+        "phone": [
+          "65690381"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
+    },
+    {
+      "id": "163633",
+      "category": "Infant and Children Items",
+      "name": "Diapers",
+      "description": "The client has recently started working part-time but earns a limited income. Her husband, who is a Long-Term Visit Pass (LTVP) holder, is employed full-time but also receives a relatively low income. The family has two young children, aged 4 and 3, both of whom have special needs. Due to the family's limited financial resources, they are facing difficulties meeting the children's basic needs, particularly in purchasing diapers.",
+      "specifications": null,
+      "contact": {
+        "org": "Allkin Family Service Centre @ Sengkang 223D",
+        "name": "Syamirul Azim",
+        "email": "syamirulazim@allkin.org.sg",
+        "phone": [
+          "63128100"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
+    },
+    {
+      "id": "163632",
+      "category": "Infant and Children Items",
+      "name": "Nature one milk powder",
+      "description": "The client has recently started working part-time but earns a limited income. Her husband, who is a Long-Term Visit Pass (LTVP) holder, is employed full-time but also receives a relatively low income. The family has two young children, aged 4 and 3, both of whom have special needs. Due to the family's limited financial resources, they are facing difficulties meeting the children's basic needs, particularly in purchasing milk powder.",
+      "specifications": "NIL",
+      "contact": {
+        "org": "Allkin Family Service Centre @ Sengkang 223D",
+        "name": "Syamirul Azim",
+        "email": "syamirulazim@allkin.org.sg",
+        "phone": [
+          "63128100"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
+    },
+    {
       "id": "162410",
       "category": "Infant and Children Items",
       "name": "Huggies Platinum Naturemade Pants - XL size",
@@ -1496,24 +1564,6 @@
         "phone": [
           "96504736",
           "64848040"
-        ]
-      },
-      "deliveryCostsCoveredByDonor": true,
-      "date": "28 Dec 2026"
-    },
-    {
-      "id": "163548",
-      "category": "Others",
-      "name": "Shower hose",
-      "description": "Client comes from a low-income family, and would require the support of a suitable shower hose for her bathroom and heater to work.",
-      "specifications": null,
-      "contact": {
-        "org": "Fei Yue Community Services",
-        "name": "Priscilla Tan",
-        "email": "priscillatan@fycs.org",
-        "phone": [
-          "60117651",
-          "63809169"
         ]
       },
       "deliveryCostsCoveredByDonor": true,
@@ -3018,6 +3068,23 @@
       "date": "30 Nov 2026"
     },
     {
+      "id": "163636",
+      "category": "Home Furnishing",
+      "name": "Wardrobe",
+      "description": "Client is a 24-year-old divorcee and mother of a 6-year-old son and both lives in a rental flat. She is currently seeking employment and has been managing the well-being of her son by herself with little support from her next-of-kin and son's biological father. Client would require a wardrobe, so that she could hers and son's clothing and other household items.",
+      "specifications": "Width: 120–135 cm; Height: 180–200 cm; Depth: 45–50 cm",
+      "contact": {
+        "org": "Viriya Family Service Centre",
+        "name": "Lim Hui Yan",
+        "email": "huiyan_lim@viriya.org.sg",
+        "phone": [
+          "62858033"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
+    },
+    {
       "id": "163623",
       "category": "Home Furnishing",
       "name": "Wardrobe",
@@ -3174,6 +3241,23 @@
       },
       "deliveryCostsCoveredByDonor": true,
       "date": "01 Dec 2026"
+    },
+    {
+      "id": "163635",
+      "category": "Medical Aids",
+      "name": "XL diapers (Tape)",
+      "description": "Patient is bedbound with high care needs. \nLimited social support with son who has stepped up to be his caregiver at home.\nFamily has multiple financial debts and requires financial assistance in consumables.",
+      "specifications": "XL",
+      "contact": {
+        "org": "Alexandra Hospital - Care &amp; Counselling",
+        "name": "Lim Yu Bing",
+        "email": "yu_bing_lim@nuhs.edu.sg",
+        "phone": [
+          "63793260"
+        ]
+      },
+      "deliveryCostsCoveredByDonor": true,
+      "date": "30 Dec 2026"
     },
     {
       "id": "163620",
@@ -3484,7 +3568,7 @@
       "category": "Electrical Home Appliances"
     },
     {
-      "id": "163572",
+      "id": "163634",
       "name": "Kenwood Major stand Mixer",
       "description": "6.7L bowl and higher-output motor for big batches and heavy dough, Good for bread-making , powerful motor. Great for baking enthusiasts",
       "location": "Farrer Park, Little India, Serangoon Road",
@@ -3511,28 +3595,6 @@
       "description": "One of the front wheels is broker but does not affect garment steaming function",
       "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
       "validTill": "21 Jan 2027",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163329",
-      "name": "Standing fan x 2",
-      "description": "Both fans are in good working condition. Nite the base of 1 of the fan is damaged due to fallen objects but had taped for safety purpose.",
-      "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Electrical Home Appliances"
-    },
-    {
-      "id": "163240",
-      "name": "Apple TV gen 3",
-      "description": "Apple TV gen 3 Full set with remote. Punggol/ Tampines preferred areas.",
-      "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-      "validTill": "31 Dec 2026",
       "ageInYears": 4,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
@@ -3570,6 +3632,17 @@
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Electrical Home Appliances"
+    },
+    {
+      "id": "163637",
+      "name": "Super Single Mattress",
+      "description": "Standard Super-single mattress size. In good condition and clean.",
+      "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+      "validTill": "29 Jan 2027",
+      "ageInYears": 4,
+      "dimensions": null,
+      "deliveryCostsCoveredByDonor": true,
+      "category": "Home Furnishing"
     },
     {
       "id": "163616",
@@ -3649,17 +3722,6 @@
       "category": "Home Furnishing"
     },
     {
-      "id": "163573",
-      "name": "Dining table 150x80x75cm",
-      "description": "Still in good condition though used for 8yrs.",
-      "location": "Admiralty Drive, Sembawang, Yishun",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": "150x80x75",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
       "id": "163558",
       "name": "Medical bed",
       "description": "Medical bed\nUsed for about 2 months by my grandma\n\nKindly contact my aunt, Mdm Soh, if interested at 9879 5255. Kindly note that we would prefer for you to pay and arrange the transport by yourself.",
@@ -3693,17 +3755,6 @@
       "category": "Home Furnishing"
     },
     {
-      "id": "163534",
-      "name": "Queen Size Brown Leatherette Bed Frame with Chrome Legs",
-      "description": "- Material: Durable brown leatherette with padded headboard.\n- Features: Sturdy construction providing solid mattress support.\n- Maintenance: Easy to assemble and keep clean.\n- Availability: Ready for immediate pickup. *Price negotiable for sincere buyer.",
-      "location": "Balestier, Toa Payoh",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
       "id": "163513",
       "name": "Vue Point TV wall mount",
       "description": "Brand new. Suitable for charity homes to mount TV on wall.",
@@ -3721,83 +3772,6 @@
       "location": "Seletar, Yio Chu Kang",
       "validTill": "01 Jan 2027",
       "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163593",
-      "name": "Double Decker Bed",
-      "description": "double decker Bed\n\nlower bed is queen size\n\nUpper bed is single size",
-      "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-      "validTill": "01 Jan 2027",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163475",
-      "name": "Single bed + mattress",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163563",
-      "name": "Double Decker Bed",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163564",
-      "name": "Double Decker Bed",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163565",
-      "name": "Double Decker Bed",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163568",
-      "name": "Double Decker Bed",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163569",
-      "name": "Double Decker Bed",
-      "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Home Furnishing"
@@ -3924,17 +3898,6 @@
       "category": "Home Furnishing"
     },
     {
-      "id": "163368",
-      "name": "Ergonomic study table",
-      "description": "Well used study desk with slight wear at wrist area, otherwise structure is firm and good to use.",
-      "location": "Admiralty Drive, Sembawang, Yishun",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
       "id": "163353",
       "name": "Whote Wardrobes",
       "description": "3 IKEA White Wardrobes, 2x3 door 1x2 door, 1 with mirror",
@@ -3968,17 +3931,6 @@
       "category": "Home Furnishing"
     },
     {
-      "id": "163319",
-      "name": "Sideboard table",
-      "description": "Sideboard cabinet display table with three drawers. Well-used condition.",
-      "location": "Changi, Flora, Loyang",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": "45 x 120 x 69 cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
       "id": "163297",
       "name": "IKEA Kallax Shelving Unit with Doors",
       "description": "3 shelving units comes with doors, with one as an open self. Collection preferably end Jan 2027",
@@ -3997,50 +3949,6 @@
       "validTill": "15 Jan 2027",
       "ageInYears": 4,
       "dimensions": "W80 x L140 x H75",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163270",
-      "name": "Wooden wine rack",
-      "description": "Wooden wine rack with 4 shelves for 16 bottles and a single drawer",
-      "location": "Changi, Flora, Loyang",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": "32cn x 50cm x 90cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163269",
-      "name": "Tower Display case",
-      "description": "Wooden tower display cabinet with a single glass door, 3 tall shelves and 1 bottom drawer",
-      "location": "Changi, Flora, Loyang",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": "45cm x 41cm x 180cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163268",
-      "name": "Tv console",
-      "description": "Used wooden tv console with 2 shelves, 2 side doors and 3 small drawers.",
-      "location": "Changi, Flora, Loyang",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": "49cm x 150cm x 90cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163220",
-      "name": "Dining Chairs",
-      "description": "Set of 4 dining chairs in PU leather. Condition 8/10.",
-      "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 3,
-      "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Home Furnishing"
     },
@@ -4074,17 +3982,6 @@
       "validTill": "11 Jan 2027",
       "ageInYears": 1,
       "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Home Furnishing"
-    },
-    {
-      "id": "163145",
-      "name": "Counter Cupboard",
-      "description": "- two-door counter height cupboard \n- parchment-look paint finishing on exteriors\n- internal shelvings in white",
-      "location": "Farrer Park, Little India, Serangoon Road",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
-      "dimensions": "1015mm(H) x 800mm(D) x 2500mm(L)",
       "deliveryCostsCoveredByDonor": true,
       "category": "Home Furnishing"
     },
@@ -4131,6 +4028,17 @@
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Home Furnishing"
+    },
+    {
+      "id": "163640",
+      "name": "Zebra Walker toy and ride on car",
+      "description": "Zebra walker toy, has music and lights with battery. Suitable for 6 to 18 months. Little car is for 12 months onwards. Prefer to send to a vwo that is in jurong east, bukit Batok, bukit Panjang area.",
+      "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+      "validTill": "29 Jan 2027",
+      "ageInYears": 2,
+      "dimensions": null,
+      "deliveryCostsCoveredByDonor": true,
+      "category": "Infant and Children Items"
     },
     {
       "id": "163630",
@@ -4210,56 +4118,12 @@
       "category": "Infant and Children Items"
     },
     {
-      "id": "163600",
-      "name": "Boy Clothes",
-      "description": "Large bag of boy clothes for 6 to 8 yrs old. Mostly around size 120 (Uniqlo). In good condition.",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
-      "id": "163597",
-      "name": "Boy Shoes",
-      "description": "5 pairs of kids/boys shoes in size uk 1.5-2, abt eur size 34. Some may need a wash but still in gd condition to wear.",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
       "id": "163581",
       "name": "High chair",
       "description": "Adjustable hair chair. Need to manually fix later depends on child’s height. (Is not food, no expiry date applicable)",
       "location": "Farrer Park, Little India, Serangoon Road",
       "validTill": "27 Jan 2027",
       "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
-      "id": "163576",
-      "name": "Used school bag lower primary",
-      "description": "Used school bag for\nLower p",
-      "location": "Admiralty Drive, Sembawang, Yishun",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
-      "id": "163527",
-      "name": "Large Bundle of Toys",
-      "description": "Delivery included",
-      "location": "Pasir Ris, Simei, Tampines",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Infant and Children Items"
@@ -4364,26 +4228,15 @@
       "category": "Infant and Children Items"
     },
     {
-      "id": "163230",
-      "name": "Soft Toys",
-      "description": "Lightly used, some not used at all. Original Disney brand",
-      "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
-    },
-    {
-      "id": "163061",
-      "name": "Walker",
-      "description": "Baby Walker",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
+      "id": "163641",
+      "name": "Cutlery organiser for kitchen sink",
+      "description": "Brand new in box. Has a knife rack within the organiser. Colour is white. Prefer to send to a vwo in jurong east, bukit batok, bukit panjang or in this region.",
+      "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+      "validTill": "29 Jan 2027",
       "ageInYears": 1,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
-      "category": "Infant and Children Items"
+      "category": "Kitchen Utility Items"
     },
     {
       "id": "163625",
@@ -4474,17 +4327,6 @@
       "category": "Medical Aids"
     },
     {
-      "id": "163362",
-      "name": "Full-size electric hospital bed",
-      "description": "Full-size electric hospital bed. Can adjust the head and leg tilt. Can adjust the height of bed. Have electric air-mattress.",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
-      "dimensions": "230cm x 90cm x 78cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Medical Aids"
-    },
-    {
       "id": "163330",
       "name": "Wound Dressing Supplies",
       "description": "Various unopened wound dressing supplies including gauzes, bandages, inadine strips, etc.",
@@ -4503,17 +4345,6 @@
       "validTill": "14 Jan 2027",
       "ageInYears": 1,
       "dimensions": "212cm x 110.5cm x 41-69cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Medical Aids"
-    },
-    {
-      "id": "162980",
-      "name": "Philips Air Purifier",
-      "description": "good condition, never use for 3years. very quite. you just need to buy the own filter",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
-      "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Medical Aids"
     },
@@ -4573,17 +4404,6 @@
       "category": "Mobility Aids"
     },
     {
-      "id": "163363",
-      "name": "Wheelchair-commode",
-      "description": "Mobile wheelchair-commode, with removable cover, and waste basin included.",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 3,
-      "dimensions": "52cm x 54cm x 100cm",
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Mobility Aids"
-    },
-    {
       "id": "163289",
       "name": "Knee brace",
       "description": "Used knee brace",
@@ -4639,33 +4459,11 @@
       "category": "Mobility Aids"
     },
     {
-      "id": "163058",
-      "name": "Manual hospital bed with mattress",
-      "description": "Manual hospital bed with mattress to giveaway.",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Mobility Aids"
-    },
-    {
       "id": "162966",
       "name": "Vaco Cast",
       "description": "Used cast. Good condition. Only 1 piece (right foot). S size.",
       "location": "Singapore",
       "validTill": "04 Jan 2027",
-      "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Mobility Aids"
-    },
-    {
-      "id": "162965",
-      "name": "Crutches",
-      "description": "Used crutches. Still in good condition",
-      "location": "Singapore",
-      "validTill": "31 Dec 2026",
       "ageInYears": 2,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
@@ -4760,34 +4558,12 @@
       "category": "Others"
     },
     {
-      "id": "163349",
-      "name": "Electric Hospital Bed with mattress",
-      "description": "Electric Hospital Bed",
-      "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 1,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Others"
-    },
-    {
       "id": "163227",
       "name": "Shower chair",
       "description": "Shower chair",
       "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
       "validTill": "13 Jan 2027",
       "ageInYears": 2,
-      "dimensions": null,
-      "deliveryCostsCoveredByDonor": true,
-      "category": "Others"
-    },
-    {
-      "id": "163210",
-      "name": "Full Set of Computer",
-      "description": "Wired mouse. Wired keyboard. Cpu and monitor. Full set. Still can use. Outdated windows. Need upgrade.",
-      "location": "Ang Mo Kio",
-      "validTill": "31 Dec 2026",
-      "ageInYears": 4,
       "dimensions": null,
       "deliveryCostsCoveredByDonor": true,
       "category": "Others"
